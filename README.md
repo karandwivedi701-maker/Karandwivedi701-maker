@@ -12,8 +12,6 @@ I am passionate about transforming raw data into meaningful insights and solving
 
 ## 🛠️ Technical Skills
 
-## 🛠️ Technical Skills
-
 ### Data Analytics Tools
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -25,7 +23,24 @@ I am passionate about transforming raw data into meaningful insights and solving
 
 ## 📂 My Projects
 
-Coming Soon! I am currently building practical Data Analytics projects.
+## 📊 Featured Data Analytics Projects
+
+| Project | Tools | Status |
+|---|---|---|
+| Employee Analysis Dashboard | Power BI | In Progress |
+| Sales Performance Analysis | Excel | Upcoming |
+| E-commerce Data Analysis | SQL | Upcoming |
+| Customer Segmentation | Python | Upcoming |
+
+### 🔍 What I Focus On
+- Data Cleaning & Transformation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Business Intelligence
+- Generating Actionable Insights
+
+More projects coming soon!
+
 
 ## 🏆 Certifications
 
